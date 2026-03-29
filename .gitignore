@@ -1,0 +1,6 @@
+venv/
+*.xlsx
+*.pdf
+msedgedriver.exe
+__pyacache__/
+*.pyc
